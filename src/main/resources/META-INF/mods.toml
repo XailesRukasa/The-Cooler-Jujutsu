@@ -1,0 +1,19 @@
+
+modLoader="javafml" #mandatory
+loaderVersion="47, "
+license="All Rights Reserved"
+
+[[mods]]
+
+modId="thecoolerjujutsu"
+version="0.1" #mandatory
+displayName="TCJJ" #mandatory
+authors="EvolGenm" #optional
+description='''${mod_description}'''
+
+[[dependencies.thecoolerjujutsu]]
+    modId="jujutsucraft"
+    mandatory=true
+    versionRange="[46.1]"
+    ordering="AFTER"
+    side="BOTH"
